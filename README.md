@@ -1,1 +1,2 @@
-# Exportaci-n-y-consumo-interno-de-los-productos-agr-colas
+# Exportación-y-consumo-interno-de-los-productos-agrícolas
+Las exportaciones de cereales y lino han seguido aproximadamente las fluctuaciones de la producción y de los precios en el mercado exterior; a menos que circunstancias accidentales como la guerra de 1914/18 introdujera, con la imposibilidad del transporte, factores de perturbación. Durante el período 1900/1930 los promedios anuales de la exportación, correspondientes a los quinquenios que se mencionan, se expresan en millones de toneladas.
